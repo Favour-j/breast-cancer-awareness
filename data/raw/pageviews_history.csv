@@ -1080,6 +1080,7 @@ Breast_cancer,2026-12-13,464
 Breast_cancer,2026-12-14,442
 Breast_cancer,2026-12-15,435
 Breast_cancer,2026-12-16,422
+Breast_cancer,2026-12-17,456
 Breast_cancer_awareness_month,2024-01-01,0
 Breast_cancer_awareness_month,2024-01-03,0
 Breast_cancer_awareness_month,2024-01-04,1
@@ -1978,6 +1979,7 @@ Breast_cancer_awareness_month,2026-12-13,1
 Breast_cancer_awareness_month,2026-12-14,1
 Breast_cancer_awareness_month,2026-12-15,1
 Breast_cancer_awareness_month,2026-12-16,0
+Breast_cancer_awareness_month,2026-12-17,1
 Breast_self-examination,2024-01-01,30
 Breast_self-examination,2024-01-02,41
 Breast_self-examination,2024-01-03,34
@@ -3059,6 +3061,7 @@ Breast_self-examination,2026-12-13,26
 Breast_self-examination,2026-12-14,14
 Breast_self-examination,2026-12-15,20
 Breast_self-examination,2026-12-16,11
+Breast_self-examination,2026-12-17,18
 Mammography,2024-01-01,223
 Mammography,2024-01-02,301
 Mammography,2024-01-03,293
@@ -4140,3 +4143,4 @@ Mammography,2026-12-13,50
 Mammography,2026-12-14,78
 Mammography,2026-12-15,92
 Mammography,2026-12-16,92
+Mammography,2026-12-17,72
